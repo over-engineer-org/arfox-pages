@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="ARFOX is an independent Android browser project exploring a calmer, more spacious mobile browsing experience on Firefox for Android and Gecko. In private development.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>ARFOX — Make room for the web.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap topline">
+      <a class="wordmark" href="#main" aria-label="ARFOX home"><img src="assets/mark.svg" alt="" width="28" height="28"><span>ARFOX</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#design">Design</a><a href="#foundation">Foundation</a><a href="#status">Release status</a>
+      </nav>
+      <a class="status-chip" href="#status"><span class="status-dot" aria-hidden="true"></span>In development</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">Independent Android browser project</p>
+        <h1 id="hero-title">Make room<br class="wide-break"> for the <span>web.</span></h1>
+        <p class="hero-description">A considered approach to mobile browsing. Familiar foundations, a floating interface, and the controls you need within reach.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#design">Explore the design</a>
+          <a class="button secondary" href="#status">Release status</a>
+        </div>
+        <p class="hero-note"><span class="status-dot" aria-hidden="true"></span>Private development. No public APK available.</p>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative ARFOX browser interface">
+        <div class="visual-top">
+          <span>INTERFACE STUDY</span><span>ARFOX / HOME</span>
+        </div>
+        <div class="orbit-ring orbit-ring-one"></div><div class="orbit-ring orbit-ring-two"></div>
+        <div class="hero-phone" aria-hidden="true">
+          <div class="phone-screen hero-screen">
+            <div class="device-status"><span>9:41</span><span class="status-glyphs">▴▴ ▬</span></div>
+            <div class="device-notch"></div>
+            <div class="hero-phone-content">
+              <div class="mini-brand"><img src="assets/mark.svg" alt=""><span>ARFOX</span></div>
+              <div class="phone-greeting">Begin anywhere.</div>
+              <div class="phone-subtext">A little space for your next idea.</div>
+              <div class="phone-tiles"><span><span class="mini-tile-icon">◎</span>Start</span><span><span class="mini-tile-icon">□</span>Bookmarks</span><span><span class="mini-tile-icon">＋</span>New</span></div>
+            </div>
+            <div class="dock">
+              <span class="dock-circle"><span class="count">1</span></span>
+              <span class="address"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="5.5"/><path d="m15 15 4 4"/></svg><span>Search the web</span></span>
+              <span class="dock-circle dots">•••</span>
+              <span class="dock-circle plus">+</span>
+            </div>
+            <span class="gesture"></span>
+          </div>
+        </div>
+        <div class="hero-caption"><span>Centered, floating navigation</span><span>Concept illustration, not a device capture</span></div>
+      </div>
+    </section>
+    <section class="design-section wrap" id="design" aria-labelledby="design-title">
+      <div class="section-heading">
+        <p class="kicker">The interface</p>
+        <h2 id="design-title">Quiet by design.<br><span>Useful by nature.</span></h2>
+        <p>Explore the intended layout, from a fresh tab to a loaded page and the native tab organizer. These interactive illustrations show the design direction, not live browser behavior.</p>
+      </div>
+      <div class="design-lab">
+        <div class="demo-controls">
+          <div class="demo-label">EXPLORE THE CONCEPT</div>
+          <div role="tablist" aria-label="Interface examples" class="demo-tabs">
+            <button id="tab-home" role="tab" type="button" aria-selected="true" aria-controls="panel-home" tabindex="0" data-view="home">Home</button>
+            <button id="tab-page" role="tab" type="button" aria-selected="false" aria-controls="panel-page" tabindex="-1" data-view="page">Page</button>
+            <button id="tab-menu" role="tab" type="button" aria-selected="false" aria-controls="panel-menu" tabindex="-1" data-view="menu">Menu</button>
+            <button id="tab-tabs" role="tab" type="button" aria-selected="false" aria-controls="panel-tabs" tabindex="-1" data-view="tabs">Tabs</button>
+          </div>
+          <div class="demo-detail" aria-live="polite" aria-atomic="true">
+            <p class="demo-legend" id="demo-label">FRESH TAB</p>
+            <h3 id="demo-title">An empty tab, not an empty design.</h3>
+            <p id="demo-text">The centered floating address field is intended to stay present before you type. Tabs, menu and new-tab actions sit beside it, not inside a generic search rectangle.</p>
+          </div>
+          <noscript><p>JavaScript is off. The Home illustration is still available.</p></noscript>
+          <div class="demo-foot">Illustrative controls only. They do not browse, copy, share or manage real tabs.</div>
+        </div>
+        <div class="demo-stage">
+          <div class="stage-grid" aria-hidden="true"></div>
+          <div class="demo-device">
+            <div class="phone-screen demo-screen" id="demo-screen">
+              <div class="device-status" aria-hidden="true"><span>9:41</span><span class="status-glyphs">▴▴ ▬</span></div>
+              <div class="device-notch" aria-hidden="true"></div>
+              <div role="tabpanel" id="panel-home" aria-labelledby="tab-home" class="demo-panel" tabindex="0">
+                <div class="interior-home" aria-hidden="true">
+                  <div class="mini-brand"><img src="assets/mark.svg" alt=""><span>ARFOX</span></div>
+                  <div class="phone-greeting">Begin anywhere.</div>
+                  <div class="phone-subtext">Start with a search or address.</div>
+                  <div class="phone-tiles"><span><span class="mini-tile-icon">◎</span>Start</span><span><span class="mini-tile-icon">□</span>Bookmarks</span><span><span class="mini-tile-icon">＋</span>New</span></div>
+                </div>
+                <div class="dock" aria-hidden="true"><span class="dock-circle"><span class="count">1</span></span><span class="address"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="5.5"/><path d="m15 15 4 4"/></svg><span>Search the web</span></span><span class="dock-circle dots">•••</span><span class="dock-circle plus">+</span></div>
+                <p class="sr-only">Concept: centered address field next to separate tab counter, overflow and new-tab controls.</p>
+              </div>
+              <div role="tabpanel" id="panel-page" aria-labelledby="tab-page" class="demo-panel" tabindex="0" hidden>
+                <div class="article-ui" aria-hidden="true"><p>THE JOURNAL / FIELD NOTES</p><h4>The quieter side<br>of the internet.</h4><div class="article-visual"><span></span><span></span><span></span></div><div class="article-text"><b>Less to see. More to read.</b><p>Good interfaces stay out of the way. Give the page room, keep navigation close and let the content speak.</p><div></div><div></div><div></div></div></div>
+                <div class="dock on-page" aria-hidden="true"><span class="dock-circle"><span class="count">2</span></span><span class="address"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 5 7 9 7 9s7-4 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>example.test</span></span><span class="dock-circle dots">•••</span><span class="dock-circle plus">+</span></div>
+                <p class="sr-only">Illustrative article, floating browser controls and site identity indicator.</p>
+              </div>
+              <div role="tabpanel" id="panel-menu" aria-labelledby="tab-menu" class="demo-panel" tabindex="0" hidden>
+                <div class="article-ui subdued" aria-hidden="true"><p>THE JOURNAL / FIELD NOTES</p><h4>The quieter side<br>of the internet.</h4><div class="article-visual"><span></span><span></span><span></span></div></div>
+                <div class="menu-sheet" aria-hidden="true"><div class="sheet-handle"></div><div class="menu-host"><span>❮</span><span>❯</span><b>example.test</b><span>↻</span></div><div class="tile-actions"><span><b>◫</b>Reader View</span><span><b>▢</b>Copy link</span><span><b>↗</b>Share</span></div><div class="menu-rows"><span><b>⌕</b>Find on page</span><span><b>⚙</b>Browser settings</span><span><b>▤</b>Bookmarks</span><span><b>◴</b>History</span><span><b>▦</b>Extensions</span><span><b>⋯</b>More</span></div></div>
+                <p class="sr-only">Three page actions: Reader View, Copy link, Share. Find on page and Browser settings follow, with lower native groups.</p>
+              </div>
+              <div role="tabpanel" id="panel-tabs" aria-labelledby="tab-tabs" class="demo-panel" tabindex="0" hidden>
+                <div class="tab-manager" aria-hidden="true"><div class="tray-title"><b>Tabs</b><span>•••</span></div><div class="tray-categories"><span class="selected">Tabs</span><span>Private</span></div><div class="tab-cards"><div class="tab-card"><div class="thumb thumb-one"><span>Journal</span><i></i><i></i></div><span>Field notes <b>×</b></span></div><div class="tab-card"><div class="thumb thumb-two"><img src="assets/mark.svg" alt=""></div><span>New tab <b>×</b></span></div></div></div>
+                <div class="dock" aria-hidden="true"><span class="dock-circle">◐</span><span class="address"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="5.5"/><path d="m15 15 4 4"/></svg><span>Search tabs</span></span><span class="dock-circle plus">+</span></div>
+                <p class="sr-only">Tab tray concept with normal/private modes, tab cards, local search and new-tab controls.</p>
+              </div>
+              <span class="gesture" aria-hidden="true"></span>
+            </div>
+          </div>
+          <span class="stage-caption">CONCEPT MOCKUP<span>NOT A DEVICE SCREENSHOT</span></span>
+        </div>
+      </div>
+      <div class="design-principles">
+        <article><span class="principle-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 7h18v10H3z"/><path d="M7 12h10M5 3h14M5 21h14"/></svg></span><h3>Floating controls</h3><p>A centered address field and separated actions, intended for the start of a session as well as browsing.</p></article>
+        <article><span class="principle-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="5" rx="2"/><rect x="9.5" y="4" width="5" height="5" rx="2"/><rect x="16" y="4" width="5" height="5" rx="2"/><path d="M4 13h16M4 17h16M4 21h16"/></svg></span><h3>Clear hierarchy</h3><p>Reader View, Copy and Share first; Find and Browser settings close below, with native actions retained.</p></article>
+        <article><span class="principle-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="13" rx="2"/><rect x="13" y="4" width="8" height="13" rx="2"/><path d="M4 21h16"/></svg></span><h3>Accessible organization</h3><p>Native tab management and private mode, with safer insets, clearer labels and touch-target review underway.</p></article>
+      </div>
+    </section>
+    <section class="foundation" id="foundation" aria-labelledby="foundation-title">
+      <div class="wrap foundation-grid">
+        <div><p class="kicker">Under the interface</p><h2 id="foundation-title">A real browser<br><span>foundation.</span></h2><p class="section-intro">ARFOX is being developed as an independent Android browser based on Firefox for Android and Gecko. The interface evolves around native browsing and tab behavior, rather than replacing the browser engine.</p><p class="fineprint">ARFOX is not an official Mozilla or Ardia product.</p></div>
+        <div class="stack-diagram" aria-label="ARFOX architecture">
+          <div class="stack-tile topstack"><div><span class="stack-caption">INTERFACE</span><strong>ARFOX</strong></div><span class="stack-symbol"><img src="assets/mark.svg" alt=""></span></div>
+          <div class="stack-connector"></div>
+          <div class="stack-tile"><div><span class="stack-caption">ANDROID BROWSER FOUNDATION</span><strong>Fenix + Android Components</strong></div><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 4v16M4 9h16"/></svg></span></div>
+          <div class="stack-connector"></div>
+          <div class="stack-tile"><div><span class="stack-caption">WEB ENGINE</span><strong>Gecko / GeckoView</strong></div><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 4 5 14 0 18-5-4-5-14 0-18Z"/></svg></span></div>
+        </div>
+      </div>
+    </section>
+    <section class="release wrap" id="status" aria-labelledby="release-title">
+      <div class="release-main">
+        <p class="kicker">Development &amp; release</p><h2 id="release-title">Getting it right<br><span>comes first.</span></h2>
+        <p>ARFOX is under active private development. A public open-source release is planned, but current APKs and source are not being offered for public download. There is no public release date yet.</p>
+        <div class="release-status"><span class="status-dot" aria-hidden="true"></span><div><strong>Private development</strong><span>Public downloads not available</span></div></div>
+      </div>
+      <div class="release-steps">
+        <article><div class="step-marker"></div><div><p class="step-status">UNDERWAY</p><h3>Interface and native behavior</h3><p>Review design consistency, native actions and accessibility across browser states.</p></div></article>
+        <article><div class="step-marker"></div><div><p class="step-status">REQUIRED BEFORE RELEASE</p><h3>Device and release qualification</h3><p>Verify builds, signing, real-device behavior, independent branding, licensing and service/privacy decisions.</p></div></article>
+        <article><div class="step-marker"></div><div><p class="step-status">PLANNED</p><h3>Public source and releases</h3><p>Publish when the relevant source and distribution requirements have been completed and approved.</p></div></article>
+      </div>
+    </section>
+    <section class="faq wrap" aria-labelledby="faq-title">
+      <div><p class="kicker">Questions</p><h2 id="faq-title">Good to know.</h2></div>
+      <div class="faq-list">
+        <details><summary>Can I download ARFOX? <span aria-hidden="true"></span></summary><p>Not yet. Builds are currently for private development and validation. Public download links will be offered only after the public distribution requirements are met.</p></details>
+        <details><summary>Is ARFOX open source? <span aria-hidden="true"></span></summary><p>It is based on open-source Firefox for Android and Gecko. An independent public source release is planned, subject to the applicable source, third-party license and attribution requirements. This page does not offer project source today.</p></details>
+        <details><summary>What are the privacy and performance claims? <span aria-hidden="true"></span></summary><p>The design retains native private browsing, and further privacy, accessibility and performance validation is part of development. An illustrative interface is not evidence of device performance, security or measured blur; no comparative performance or absolute privacy claims are made.</p></details>
+        <details><summary>Does this website track me? <span aria-hidden="true"></span></summary><p>This landing page has no analytics scripts, advertising trackers, forms, social embeds or third-party fonts. The hosting provider may process ordinary service requests; the page does not collect browser account or personal details.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footline"><div><a class="wordmark" href="#main" aria-label="ARFOX home"><img src="assets/mark.svg" alt="" width="28" height="28"><span>ARFOX</span></a><p>Independent Android browser project. In development.</p></div><div class="footer-links"><a href="#design">Design</a><a href="#foundation">Foundation</a><a href="#status">Release status</a></div></div><div class="wrap foot-bottom"><span>Independent project. Not affiliated with Mozilla or Ardia.</span><a href="#main">Back to top</a></div></footer>
+</body>
+</html>
+
